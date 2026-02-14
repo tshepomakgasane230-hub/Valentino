@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<!--
+    Valentine Prank Project
+    Author: Tshepo
+    Year: 2026
+-->
+
+<html>
+<head>
+    <title>Valentine Prank</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffccdd);
+            padding-top: 120px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #ff0066;
+            font-size: 32px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #222;
+            animation: pop 0.6s ease;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); opacity: 0; }
+            20% { opacity: 1; }
+            100% { transform: translateY(-10vh); opacity: 0; }
+        }
+
+        @keyframes pop {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="mainText">Will you be my Valentine? ❤️💘✨</h1>
+
+    <div style="font-size:40px;">😍💌💖</div>
+
+    <button id="yesBtn">YES ❤️🥰</button>
+    <button id="noBtn">NO 💔🙃</button>
+
+    <div id="message"></div>
+
+    <footer>
+        Created by Tshepo 💻🔥
+    </footer>
+
+    <script>
+        const yesBtn = document.getElementById("yesBtn");
+        const noBtn = document.getElementById("noBtn");
+        const mainText = document.getElementById("mainText");
+        const message = document.getElementById("message");
+
+        let scaleSize = 1;
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerText = "💖";
+            heart.style.left = Math.random() * window.innerWidth + "px";
+            heart.style.fontSize = (20 + Math.random() * 20) + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+
+        noBtn.addEventListener("click", function() {
+            mainText.innerText = "Are you sure? 🤨😏";
+
+            if (scaleSize > 0.3) {
+                scaleSize -= 0.15;
+                noBtn.style.transform = "scale(" + scaleSize + ")";
+            }
+        });
+
+        yesBtn.addEventListener("click", function() {
+            yesBtn.style.display = "none";
+            noBtn.style.display = "none";
+            mainText.innerText = "";
+            message.innerText =
+            "RELAX 😭😂💀 YOU'RE NOT GETTING ANYTHING TODAY 🎁❌ AKER YOU CHOSE SELF-LOVE 💅 AND YOU FIGHT MEN WENA!!! 🤣🔥💥";
+        });
+
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<!--
+    Valentine Prank Project
+    Author: Tshepo
+    Year: 2026
+-->
+
+<html>
+<head>
+    <title>Valentine Prank</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffccdd);
+            padding-top: 120px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #ff0066;
+            font-size: 32px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #222;
+            animation: pop 0.6s ease;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); opacity: 0; }
+            20% { opacity: 1; }
+            100% { transform: translateY(-10vh); opacity: 0; }
+        }
+
+        @keyframes pop {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="mainText">Will you be my Valentine? ❤️💘✨</h1>
+
+    <div style="font-size:40px;">😍💌💖</div>
+
+    <button id="yesBtn">YES ❤️🥰</button>
+    <button id="noBtn">NO 💔🙃</button>
+
+    <div id="message"></div>
+
+    <footer>
+        Created by Tshepo 💻🔥
+    </footer>
+
+    <script>
+        const yesBtn = document.getElementById("yesBtn");
+        const noBtn = document.getElementById("noBtn");
+        const mainText = document.getElementById("mainText");
+        const message = document.getElementById("message");
+
+        let scaleSize = 1;
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerText = "💖";
+            heart.style.left = Math.random() * window.innerWidth + "px";
+            heart.style.fontSize = (20 + Math.random() * 20) + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+
+        noBtn.addEventListener("click", function() {
+            mainText.innerText = "Are you sure? 🤨😏";
+
+            if (scaleSize > 0.3) {
+                scaleSize -= 0.15;
+                noBtn.style.transform = "scale(" + scaleSize + ")";
+            }
+        });
+
+        yesBtn.addEventListener("click", function() {
+            yesBtn.style.display = "none";
+            noBtn.style.display = "none";
+            mainText.innerText = "";
+            message.innerText =
+            "RELAX 😭😂💀 YOU'RE NOT GETTING ANYTHING TODAY 🎁❌ AKER YOU CHOSE SELF-LOVE 💅 AND YOU FIGHT MEN WENA!!! 🤣🔥💥";
+        });
+
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<!--
+    Valentine Prank Project
+    Author: Tshepo
+    Year: 2026
+-->
+
+<html>
+<head>
+    <title>Valentine Prank</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffccdd);
+            padding-top: 120px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #ff0066;
+            font-size: 32px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #222;
+            animation: pop 0.6s ease;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); opacity: 0; }
+            20% { opacity: 1; }
+            100% { transform: translateY(-10vh); opacity: 0; }
+        }
+
+        @keyframes pop {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="mainText">Will you be my Valentine? ❤️💘✨</h1>
+
+    <div style="font-size:40px;">😍💌💖</div>
+
+    <button id="yesBtn">YES ❤️🥰</button>
+    <button id="noBtn">NO 💔🙃</button>
+
+    <div id="message"></div>
+
+    <footer>
+        Created by Tshepo 💻🔥
+    </footer>
+
+    <script>
+        const yesBtn = document.getElementById("yesBtn");
+        const noBtn = document.getElementById("noBtn");
+        const mainText = document.getElementById("mainText");
+        const message = document.getElementById("message");
+
+        let scaleSize = 1;
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerText = "💖";
+            heart.style.left = Math.random() * window.innerWidth + "px";
+            heart.style.fontSize = (20 + Math.random() * 20) + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+
+        noBtn.addEventListener("click", function() {
+            mainText.innerText = "Are you sure? 🤨😏";
+
+            if (scaleSize > 0.3) {
+                scaleSize -= 0.15;
+                noBtn.style.transform = "scale(" + scaleSize + ")";
+            }
+        });
+
+        yesBtn.addEventListener("click", function() {
+            yesBtn.style.display = "none";
+            noBtn.style.display = "none";
+            mainText.innerText = "";
+            message.innerText =
+            "RELAX 😭😂💀 YOU'RE NOT GETTING ANYTHING TODAY 🎁❌ AKER YOU CHOSE SELF-LOVE 💅 AND YOU FIGHT MEN WENA!!! 🤣🔥💥";
+        });
+
+    </script>
+
+</body>
+</html>
+
